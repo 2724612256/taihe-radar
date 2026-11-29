@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-11-29_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-11-29",
+  "at": "2026-11-29T13:37:13.738Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "警方通报50余人摘橘逃单",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A550%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E9%80%83%E5%8D%95%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "干部卧底送外卖14天发现145个问题",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "一起看12月新规",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%9C%8B12%E6%9C%88%E6%96%B0%E8%A7%84%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "Lisa和伴舞的尺度",
+          "url": "https://s.weibo.com/weibo?q=%23Lisa%E5%92%8C%E4%BC%B4%E8%88%9E%E7%9A%84%E5%B0%BA%E5%BA%A6%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "王楚钦孙颖莎混双上场",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E6%B7%B7%E5%8F%8C%E4%B8%8A%E5%9C%BA%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "湘超半决赛长沙vs永州",
+          "url": "https://www.douyin.com/hot/2771018",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "比玩捏捏更过瘾的是自己做捏捏",
+          "url": "https://www.douyin.com/hot/2770512",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "长征六号丙遥三运载火箭发射成功",
+          "url": "https://www.douyin.com/hot/2770852",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "神舟二十三号返回在即救护队备勤",
+          "url": "https://www.douyin.com/hot/2770621",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "第五人格新角色技能公开",
+          "url": "https://www.douyin.com/hot/2771022",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "12月最强回暖将开始",
+          "url": "https://search.bilibili.com/all?keyword=12%E6%9C%88%E6%9C%80%E5%BC%BA%E5%9B%9E%E6%9A%96%E5%B0%86%E5%BC%80%E5%A7%8B",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "Bin和Xun回忆推掉水晶那一秒",
+          "url": "https://search.bilibili.com/all?keyword=Bin%E5%92%8CXun%E5%9B%9E%E5%BF%86%E6%8E%A8%E6%8E%89%E6%B0%B4%E6%99%B6%E9%82%A3%E4%B8%80%E7%A7%92",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "雨爱之曼联再丢4球",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%A8%E7%88%B1%E4%B9%8B%E6%9B%BC%E8%81%94%E5%86%8D%E4%B8%A24%E7%90%83",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "三角洲行动烽火世界杯",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "乌军为何去非洲袭击俄军舰艇",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B9%8C%E5%86%9B%E4%B8%BA%E4%BD%95%E5%8E%BB%E9%9D%9E%E6%B4%B2%E8%A2%AD%E5%87%BB%E4%BF%84%E5%86%9B%E8%88%B0%E8%89%87",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
