@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-11-29_noon",
+  "slot": "noon",
+  "slotName": "午报",
+  "date": "2026-11-29",
+  "at": "2026-11-29T03:50:44.119Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "国考",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "iPhoneDuo直播中爆屏",
+          "url": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "来自天宫的礼物即将抵达地球",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "霍启山娜然宣布恋情",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "爷爷从来没有把刘星当成后孙",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E4%BB%8E%E6%9D%A5%E6%B2%A1%E6%9C%89%E6%8A%8A%E5%88%98%E6%98%9F%E5%BD%93%E6%88%90%E5%90%8E%E5%AD%99%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "曼联主场0:4不敌布伦特福德",
+          "url": "https://www.douyin.com/hot/2770269",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "2026年成都混团抽签结果",
+          "url": "https://www.douyin.com/hot/2769529",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "我国智慧农业应用场景加速拓展",
+          "url": "https://www.douyin.com/hot/2770226",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "巴方官员同巴基斯坦航天员通话",
+          "url": "https://www.douyin.com/hot/2769319",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "跟着恩利逛吃沈阳找回童年记忆",
+          "url": "https://www.douyin.com/hot/2770303",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "神23神24航天员完成在轨交接",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E23%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "AI发展会催生出新岗位吗",
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%8F%91%E5%B1%95%E4%BC%9A%E5%82%AC%E7%94%9F%E5%87%BA%E6%96%B0%E5%B2%97%E4%BD%8D%E5%90%97",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "2026高百总决赛",
+          "url": "https://search.bilibili.com/all?keyword=2026%E9%AB%98%E7%99%BE%E6%80%BB%E5%86%B3%E8%B5%9B",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "AI大模型算法对抗大赛",
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95%E5%AF%B9%E6%8A%97%E5%A4%A7%E8%B5%9B",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "steam开启黑五哪些值得买",
+          "url": "https://search.bilibili.com/all?keyword=steam%E5%BC%80%E5%90%AF%E9%BB%91%E4%BA%94%E5%93%AA%E4%BA%9B%E5%80%BC%E5%BE%97%E4%B9%B0",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
