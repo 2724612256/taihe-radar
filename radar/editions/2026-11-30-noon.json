@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-11-30_noon",
+  "slot": "noon",
+  "slotName": "午报",
+  "date": "2026-11-30",
+  "at": "2026-11-30T04:21:21.225Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "05后女大学生反向代购月入6万多",
+          "url": "https://s.weibo.com/weibo?q=%2305%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "小米海信海尔回应电视仍有开机广告",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B5%B7%E4%BF%A1%E6%B5%B7%E5%B0%94%E5%9B%9E%E5%BA%94%E7%94%B5%E8%A7%86%E4%BB%8D%E6%9C%89%E5%BC%80%E6%9C%BA%E5%B9%BF%E5%91%8A%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "神舟二十三号返回全记录",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "伊能静 我谁也不站",
+          "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%20%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "建议大家要多交低熵体朋友",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "金正恩将访华",
+          "url": "https://www.douyin.com/hot/2771692",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "巴基斯坦航天员顺利出舱",
+          "url": "https://www.douyin.com/hot/2771608",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "神23载人飞行任务取得圆满成功",
+          "url": "https://www.douyin.com/hot/2771901",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "中国男篮致歉",
+          "url": "https://www.douyin.com/hot/2771628",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "神舟二十三号返回全记录",
+          "url": "https://www.douyin.com/hot/2771672",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "神舟二十三号飞船成功着陆",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E9%A3%9E%E8%88%B9%E6%88%90%E5%8A%9F%E7%9D%80%E9%99%86",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "金正恩将访华",
+          "url": "https://search.bilibili.com/all?keyword=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "本届菲奖会是最后的纯人类得主吗",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9C%AC%E5%B1%8A%E8%8F%B2%E5%A5%96%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84%E7%BA%AF%E4%BA%BA%E7%B1%BB%E5%BE%97%E4%B8%BB%E5%90%97",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "阿森纳2-2两度追平曼城",
+          "url": "https://search.bilibili.com/all?keyword=%E9%98%BF%E6%A3%AE%E7%BA%B32-2%E4%B8%A4%E5%BA%A6%E8%BF%BD%E5%B9%B3%E6%9B%BC%E5%9F%8E",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "看中国汽车如何踏浪出海",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E8%B8%8F%E6%B5%AA%E5%87%BA%E6%B5%B7",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
