@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-06_morning",
+  "slot": "morning",
+  "slotName": "早报",
+  "date": "2026-12-06",
+  "at": "2026-12-05T18:51:18.387Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "跟妈妈同住一个月听见衰老",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "PEL白小纯被指背后说坏话",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%A2%AB%E6%8C%87%E8%83%8C%E5%90%8E%E8%AF%B4%E5%9D%8F%E8%AF%9D%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "高铁时速400公里时代要来了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "王楚然尖叫之夜内场最忙的人",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "沈腾站起来帮成毅解围",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "陈伯血战到底杯决赛之夜",
+          "url": "https://www.douyin.com/hot/2783419",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "冷都女妆容的韩系御姐味拉满了",
+          "url": "https://www.douyin.com/hot/2782798",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "天问二号首次成功开展小行星采样",
+          "url": "https://www.douyin.com/hot/2782751",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "隧道内起火应该怎么办",
+          "url": "https://www.douyin.com/hot/2782384",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "中国海警正告菲方停止挑衅滋事",
+          "url": "https://www.douyin.com/hot/2783079",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "灵笼落子无悔前瞻PV",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%B5%E7%AC%BC",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "南方多地打破12月高温纪录",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%89%93%E7%A0%B412%E6%9C%88%E9%AB%98%E6%B8%A9%E7%BA%AA%E5%BD%95",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "猎鹰止步新加坡Major",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8C%8E%E9%B9%B0%E6%AD%A2%E6%AD%A5%E6%96%B0%E5%8A%A0%E5%9D%A1Major",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "用GTA6的方式打开上海",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8GTA6%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%93%E5%BC%80%E4%B8%8A%E6%B5%B7",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "假如热梗都变成出土文物",
+          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E7%83%AD%E6%A2%97%E9%83%BD%E5%8F%98%E6%88%90%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A9",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
