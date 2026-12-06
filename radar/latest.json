@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T13:45:51.548Z",
+  "generatedAt": "2026-12-06T18:48:56.448Z",
   "edition": {
-    "id": "ed_2026-12-06_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-06",
-    "at": "2026-12-06T13:45:51.548Z",
+    "id": "ed_2026-12-07_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2026-12-07",
+    "at": "2026-12-06T18:48:56.448Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "被理发师贴嘴唇卡里还有九百块",
-            "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E7%90%86%E5%8F%91%E5%B8%88%E8%B4%B4%E5%98%B4%E5%94%87%E5%8D%A1%E9%87%8C%E8%BF%98%E6%9C%89%E4%B9%9D%E7%99%BE%E5%9D%97&t=31&band_rank=1&Refer=top",
+            "title": "赘婿出冠名权娶上亿千金",
+            "url": "https://s.weibo.com/weibo?q=%E8%B5%98%E5%A9%BF%E5%87%BA%E5%86%A0%E5%90%8D%E6%9D%83%E5%A8%B6%E4%B8%8A%E4%BA%BF%E5%8D%83%E9%87%91&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "王楚钦vs张本智和",
-            "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&t=31&band_rank=2&Refer=top",
+            "title": "12岁男孩踩死华人厨师最多只关18个月",
+            "url": "https://s.weibo.com/weibo?q=%2312%E5%B2%81%E7%94%B7%E5%AD%A9%E8%B8%A9%E6%AD%BB%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%9C%80%E5%A4%9A%E5%8F%AA%E5%85%B318%E4%B8%AA%E6%9C%88%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "中国展示月壤全家福",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F%23&t=31&band_rank=3&Refer=top",
+            "title": "九大海军参展机型抢先看",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%A4%A7%E6%B5%B7%E5%86%9B%E5%8F%82%E5%B1%95%E6%9C%BA%E5%9E%8B%E6%8A%A2%E5%85%88%E7%9C%8B%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "张凌赫白鹿好浓的be宿命感",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%99%BD%E9%B9%BF%E5%A5%BD%E6%B5%93%E7%9A%84be%E5%AE%BF%E5%91%BD%E6%84%9F%23&t=31&band_rank=4&Refer=top",
+            "title": "田曦薇李一桐真的回不去了吗",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "PEL",
-            "url": "https://s.weibo.com/weibo?q=PEL&t=31&band_rank=5&Refer=top",
+            "title": "孙颖莎把张本美和打到快哭了",
+            "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,26 +50,26 @@
         "items": [
           {
             "rank": 1,
-            "title": "混团世界杯中日决赛开打",
-            "url": "https://www.douyin.com/hot/2784096",
-            "hot": ""
-          },
-          {
-            "rank": 2,
             "title": "吴宜泽成首位00后斯诺克世界第一",
             "url": "https://www.douyin.com/hot/2783751",
             "hot": ""
           },
           {
+            "rank": 2,
+            "title": "AG卫冕2026CFS冠军",
+            "url": "https://www.douyin.com/hot/2785178",
+            "hot": ""
+          },
+          {
             "rank": 3,
-            "title": "文化中国行至味是中餐",
-            "url": "https://www.douyin.com/hot/2784466",
+            "title": "中国海上风电占全球一半以上",
+            "url": "https://www.douyin.com/hot/2785165",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "大同古城落雪氛围感拉满",
-            "url": "https://www.douyin.com/hot/2784372",
+            "title": "马航MH370失联12年后重启搜寻",
+            "url": "https://www.douyin.com/hot/2783764",
             "hot": ""
           },
           {
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
+            "title": "英伟达AI服务器暂停出货",
+            "url": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BEAI%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9A%82%E5%81%9C%E5%87%BA%E8%B4%A7",
+            "hot": ""
+          },
+          {
+            "rank": 2,
             "title": "谷歌形式化2.8万篇人类论文",
             "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%BD%A2%E5%BC%8F%E5%8C%962.8%E4%B8%87%E7%AF%87%E4%BA%BA%E7%B1%BB%E8%AE%BA%E6%96%87",
             "hot": ""
           },
           {
-            "rank": 2,
-            "title": "LEV vs TE 无畏契约源能邀请赛",
-            "url": "https://search.bilibili.com/all?keyword=LEV%20TE",
-            "hot": ""
-          },
-          {
             "rank": 3,
-            "title": "MOUZ vs Spirit 新加坡Major",
-            "url": "https://search.bilibili.com/all?keyword=MOUZ%20Spirit",
+            "title": "多动症王子救玲珑",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E5%8A%A8%E7%97%87%E7%8E%8B%E5%AD%90%E6%95%91%E7%8E%B2%E7%8F%91",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "用GTA的方式打开大学生活",
-            "url": "https://search.bilibili.com/all?keyword=%E7%94%A8GTA%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%93%E5%BC%80%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B4%BB",
+            "title": "京介或将被猎鹰下放",
+            "url": "https://search.bilibili.com/all?keyword=%E4%BA%AC%E4%BB%8B%E6%88%96%E5%B0%86%E8%A2%AB%E7%8C%8E%E9%B9%B0%E4%B8%8B%E6%94%BE",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "UP主采访笔记本电脑为何涨价",
-            "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E9%87%87%E8%AE%BF%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%B8%BA%E4%BD%95%E6%B6%A8%E4%BB%B7",
+            "title": "Spirit晋级Major八强",
+            "url": "https://search.bilibili.com/all?keyword=Spirit%E6%99%8B%E7%BA%A7Major%E5%85%AB%E5%BC%BA",
             "hot": ""
           }
         ]
