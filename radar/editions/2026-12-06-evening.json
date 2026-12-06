@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-06_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-12-06",
+  "at": "2026-12-06T13:45:51.548Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "被理发师贴嘴唇卡里还有九百块",
+          "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E7%90%86%E5%8F%91%E5%B8%88%E8%B4%B4%E5%98%B4%E5%94%87%E5%8D%A1%E9%87%8C%E8%BF%98%E6%9C%89%E4%B9%9D%E7%99%BE%E5%9D%97&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "王楚钦vs张本智和",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "中国展示月壤全家福",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "张凌赫白鹿好浓的be宿命感",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%99%BD%E9%B9%BF%E5%A5%BD%E6%B5%93%E7%9A%84be%E5%AE%BF%E5%91%BD%E6%84%9F%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=PEL&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "混团世界杯中日决赛开打",
+          "url": "https://www.douyin.com/hot/2784096",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "吴宜泽成首位00后斯诺克世界第一",
+          "url": "https://www.douyin.com/hot/2783751",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "文化中国行至味是中餐",
+          "url": "https://www.douyin.com/hot/2784466",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "大同古城落雪氛围感拉满",
+          "url": "https://www.douyin.com/hot/2784372",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "用破古西坡哟打开冬日穿搭",
+          "url": "https://www.douyin.com/hot/2784106",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "谷歌形式化2.8万篇人类论文",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%BD%A2%E5%BC%8F%E5%8C%962.8%E4%B8%87%E7%AF%87%E4%BA%BA%E7%B1%BB%E8%AE%BA%E6%96%87",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "LEV vs TE 无畏契约源能邀请赛",
+          "url": "https://search.bilibili.com/all?keyword=LEV%20TE",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "MOUZ vs Spirit 新加坡Major",
+          "url": "https://search.bilibili.com/all?keyword=MOUZ%20Spirit",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "用GTA的方式打开大学生活",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8GTA%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%93%E5%BC%80%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B4%BB",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "UP主采访笔记本电脑为何涨价",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E9%87%87%E8%AE%BF%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%B8%BA%E4%BD%95%E6%B6%A8%E4%BB%B7",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
