@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-08_morning",
+  "slot": "morning",
+  "slotName": "早报",
+  "date": "2026-12-08",
+  "at": "2026-12-07T23:55:57.987Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "纽约法官安慰17岁杀人嫌犯",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "美国华人处境",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E5%A4%84%E5%A2%83&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "文化中国行大雪节气",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "肩颈不舒服试试靠墙拉伸",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%82%A9%E9%A2%88%E4%B8%8D%E8%88%92%E6%9C%8D%E8%AF%95%E8%AF%95%E9%9D%A0%E5%A2%99%E6%8B%89%E4%BC%B8%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "贾玲低调打磨新片",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E4%BD%8E%E8%B0%83%E6%89%93%E7%A3%A8%E6%96%B0%E7%89%87%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "外交部强烈谴责巴基斯坦恐袭事件",
+          "url": "https://www.douyin.com/hot/2786666",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/hot/2767863",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "这堂青春课跨越百年而来",
+          "url": "https://www.douyin.com/hot/2787326",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "英媒称曼城将被扣207分",
+          "url": "https://www.douyin.com/hot/2786189",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "2026我的旅途之最",
+          "url": "https://www.douyin.com/hot/2786609",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "持续寒冷来了",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8C%81%E7%BB%AD%E5%AF%92%E5%86%B7%E6%9D%A5%E4%BA%86",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "LPDDR4X库存积压价格或跌",
+          "url": "https://search.bilibili.com/all?keyword=LPDDR4X%E5%BA%93%E5%AD%98%E7%A7%AF%E5%8E%8B%E4%BB%B7%E6%A0%BC%E6%88%96%E8%B7%8C",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "OpenAI称已证伪庞加莱猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "特朗普改造华盛顿引何争议",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E9%80%A0%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%BC%95%E4%BD%95%E4%BA%89%E8%AE%AE",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "用三辆痛车硬控甲亢哥",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8%E4%B8%89%E8%BE%86%E7%97%9B%E8%BD%A6%E7%A1%AC%E6%8E%A7%E7%94%B2%E4%BA%A2%E5%93%A5",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
