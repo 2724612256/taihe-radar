@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-07_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-12-07",
+  "at": "2026-12-07T15:50:35.861Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "178厘米儿子不满14岁还得挂儿科",
+          "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "社保基金股票投资上限40%",
+          "url": "https://s.weibo.com/weibo?q=%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E8%82%A1%E7%A5%A8%E6%8A%95%E8%B5%84%E4%B8%8A%E9%99%9040%25&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "文化中国行大雪节气",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "网传秦岚辛芷蕾胡先煦赵昭仪新综艺",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E7%A7%A6%E5%B2%9A%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%83%A1%E5%85%88%E7%85%A6%E8%B5%B5%E6%98%AD%E4%BB%AA%E6%96%B0%E7%BB%BC%E8%89%BA%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "两名试飞员牺牲前说再做一遍一二三",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%90%8D%E8%AF%95%E9%A3%9E%E5%91%98%E7%89%BA%E7%89%B2%E5%89%8D%E8%AF%B4%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D%E4%B8%80%E4%BA%8C%E4%B8%89&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "巴特尔任自然资源部党组书记",
+          "url": "https://www.douyin.com/hot/2787213",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/hot/2767863",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "这堂青春课跨越百年而来1207",
+          "url": "https://www.douyin.com/hot/2787166",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "2026我的旅途之最",
+          "url": "https://www.douyin.com/hot/2786609",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "LEV AG对阵JDG GEN",
+          "url": "https://www.douyin.com/hot/2786444",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "LPDDR4X库存积压价格或跌",
+          "url": "https://search.bilibili.com/all?keyword=LPDDR4X%E5%BA%93%E5%AD%98%E7%A7%AF%E5%8E%8B%E4%BB%B7%E6%A0%BC%E6%88%96%E8%B7%8C",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "复联5里美队雷神重聚了",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E9%87%8C%E7%BE%8E%E9%98%9F%E9%9B%B7%E7%A5%9E%E9%87%8D%E8%81%9A%E4%BA%86",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "持续寒冷来了",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8C%81%E7%BB%AD%E5%AF%92%E5%86%B7%E6%9D%A5%E4%BA%86",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "OpenAI称已证伪庞加莱猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "LEV拿下GEN豪取五连胜",
+          "url": "https://search.bilibili.com/all?keyword=LEV%E6%8B%BF%E4%B8%8BGEN%E8%B1%AA%E5%8F%96%E4%BA%94%E8%BF%9E%E8%83%9C",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
