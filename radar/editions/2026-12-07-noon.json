@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-07_noon",
+  "slot": "noon",
+  "slotName": "午报",
+  "date": "2026-12-07",
+  "at": "2026-12-07T04:22:46.775Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "女子辞职后发现怀孕仲裁复职被驳",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%BE%9E%E8%81%8C%E5%90%8E%E5%8F%91%E7%8E%B0%E6%80%80%E5%AD%95%E4%BB%B2%E8%A3%81%E5%A4%8D%E8%81%8C%E8%A2%AB%E9%A9%B3%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "特朗普回应华人厨师被殴打后身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "大雪节气氛围感拉满",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "丞磊只发和王楚然合照引粉丝不满",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%8F%AA%E5%8F%91%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%88%E7%85%A7%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "比特币",
+          "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "美股12月7日启动23小时交易",
+          "url": "https://www.douyin.com/hot/2784851",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "今日大雪",
+          "url": "https://www.douyin.com/hot/2785362",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "多款国产新装备在航展首秀",
+          "url": "https://www.douyin.com/hot/2785657",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "AG卫冕2026CFS冠军",
+          "url": "https://www.douyin.com/hot/2785178",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "第十六届中国航展",
+          "url": "https://www.douyin.com/hot/2767863",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "网红脆皮红薯捏捏是什么味",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BD%91%E7%BA%A2%E8%84%86%E7%9A%AE%E7%BA%A2%E8%96%AF%E6%8D%8F%E6%8D%8F%E6%98%AF%E4%BB%80%E4%B9%88%E5%91%B3",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "异环妮夏实机PV",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%82%E7%8E%AF%E5%A6%AE%E5%A4%8F%E5%AE%9E%E6%9C%BAPV",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "AI研究数学的上限究竟在哪",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "无限速首曝PV",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A0%E9%99%90%E9%80%9F%E9%A6%96%E6%9B%9DPV",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "中国航展精彩亮点抢先看",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%B2%BE%E5%BD%A9%E4%BA%AE%E7%82%B9%E6%8A%A2%E5%85%88%E7%9C%8B",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
