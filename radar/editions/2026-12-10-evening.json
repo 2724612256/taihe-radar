@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-10_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-12-10",
+  "at": "2026-12-10T11:22:36.731Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "被解聘老师称感到寒心丢人",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%A7%A3%E8%81%98%E8%80%81%E5%B8%88%E7%A7%B0%E6%84%9F%E5%88%B0%E5%AF%92%E5%BF%83%E4%B8%A2%E4%BA%BA%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "网红让老人喝西梅汁致其腹泻并录像",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E7%BA%A2%E8%AE%A9%E8%80%81%E4%BA%BA%E5%96%9D%E8%A5%BF%E6%A2%85%E6%B1%81%E8%87%B4%E5%85%B6%E8%85%B9%E6%B3%BB%E5%B9%B6%E5%BD%95%E5%83%8F%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "AI赋能千行百业激活消费新动能",
+          "url": "https://s.weibo.com/weibo?q=%23AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "烟台科技学院 师生互扇巴掌",
+          "url": "https://s.weibo.com/weibo?q=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%20%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "张萌质问马天宇为什么和公司艺人泄密",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%B4%A8%E9%97%AE%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E5%85%AC%E5%8F%B8%E8%89%BA%E4%BA%BA%E6%B3%84%E5%AF%86%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "中央经济工作会议在京举行",
+          "url": "https://www.douyin.com/hot/2795167",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "英伟达回应黄仁勋降薪",
+          "url": "https://www.douyin.com/hot/2793191",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "大国重器 以命铸之",
+          "url": "https://www.douyin.com/hot/2794389",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "皇马4:2阿森纳",
+          "url": "https://www.douyin.com/hot/2792883",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "美联储宣布加息25个基点",
+          "url": "https://www.douyin.com/hot/2792860",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "珠海航展上的模型都是真的吗",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%B8%8A%E7%9A%84%E6%A8%A1%E5%9E%8B%E9%83%BD%E6%98%AF%E7%9C%9F%E7%9A%84%E5%90%97",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "原神冰之女皇角色PV",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%A7%92%E8%89%B2PV",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "LEV vs TE VCT",
+          "url": "https://search.bilibili.com/all?keyword=LEV%20TE",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "8K实拍歼-20A高能瞬间",
+          "url": "https://search.bilibili.com/all?keyword=8K%E5%AE%9E%E6%8B%8D%E6%AD%BC-20A%E9%AB%98%E8%83%BD%E7%9E%AC%E9%97%B4",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "谷歌AI攻克数学难题展现何种能力",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
