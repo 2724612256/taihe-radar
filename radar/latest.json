@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T21:07:45.517Z",
+  "generatedAt": "2026-12-12T03:33:48.803Z",
   "edition": {
-    "id": "ed_2026-12-12_morning",
-    "slot": "morning",
-    "slotName": "早报",
+    "id": "ed_2026-12-12_noon",
+    "slot": "noon",
+    "slotName": "午报",
     "date": "2026-12-12",
-    "at": "2026-12-11T21:07:45.517Z",
+    "at": "2026-12-12T03:33:48.803Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "网友喊话茶百道下架苹果糖",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23&t=31&band_rank=1&Refer=top",
+            "title": "六级",
+            "url": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "闪婚后丈夫发现妻子患精神分裂症",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87%23&t=31&band_rank=2&Refer=top",
+            "title": "近十年真爆剧仅15部",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%E4%BB%8515%E9%83%A8%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "我国汽车前11月出口首破千万辆",
-            "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%89%8D11%E6%9C%88%E5%87%BA%E5%8F%A3%E9%A6%96%E7%A0%B4%E5%8D%83%E4%B8%87%E8%BE%86%23&t=31&band_rank=3&Refer=top",
+            "title": "民生是经济发展的出发点和落脚点",
+            "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E7%94%9F%E6%98%AF%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E7%9A%84%E5%87%BA%E5%8F%91%E7%82%B9%E5%92%8C%E8%90%BD%E8%84%9A%E7%82%B9%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "什么是肝吸虫",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%BB%80%E4%B9%88%E6%98%AF%E8%82%9D%E5%90%B8%E8%99%AB%23&t=31&band_rank=4&Refer=top",
+            "title": "四级作文",
+            "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E4%BD%9C%E6%96%87&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "广东一家8口吃鱼生6人惹上肝吸虫",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E4%B8%80%E5%AE%B68%E5%8F%A3%E5%90%83%E9%B1%BC%E7%94%9F6%E4%BA%BA%E6%83%B9%E4%B8%8A%E8%82%9D%E5%90%B8%E8%99%AB%23&t=31&band_rank=5&Refer=top",
+            "title": "网友总结近十年真爆剧",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%80%BB%E7%BB%93%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "习近平将赴美出席G20峰会",
-            "url": "https://www.douyin.com/hot/2797492",
+            "title": "天津迎来了真正的宣发期",
+            "url": "https://www.douyin.com/hot/2796503",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "第十六届中国航展",
-            "url": "https://www.douyin.com/hot/2767863",
+            "title": "双人成行2首支预告公布",
+            "url": "https://www.douyin.com/hot/2797944",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "金砖国家治国理政研讨会举办",
-            "url": "https://www.douyin.com/hot/2798738",
+            "title": "8个数看中国经济今年成绩",
+            "url": "https://www.douyin.com/hot/2798256",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "内塔尼亚胡下台意味着什么",
-            "url": "https://www.douyin.com/hot/2796220",
+            "title": "普京与特朗普通话谈新年停火",
+            "url": "https://www.douyin.com/hot/2799523",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "AG战胜VIT晋级决赛",
-            "url": "https://www.douyin.com/hot/2798027",
+            "title": "黄河石林的弯挡不住上进的心",
+            "url": "https://www.douyin.com/hot/2796861",
             "hot": ""
           }
         ]
@@ -92,26 +92,26 @@
           },
           {
             "rank": 2,
-            "title": "RTX5090D跌幅有多猛",
-            "url": "https://search.bilibili.com/all?keyword=RTX5090D%E8%B7%8C%E5%B9%85%E6%9C%89%E5%A4%9A%E7%8C%9B",
+            "title": "韩立炼制降灵符",
+            "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "黑豹战胜绿龙晋级半决赛",
-            "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E8%B1%B9%E6%88%98%E8%83%9C%E7%BB%BF%E9%BE%99%E6%99%8B%E7%BA%A7%E5%8D%8A%E5%86%B3%E8%B5%9B",
+            "title": "白银之城灰姑娘角色PV",
+            "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E7%81%B0%E5%A7%91%E5%A8%98%E8%A7%92%E8%89%B2PV",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "哪个AI能写出BUG最多的代码",
-            "url": "https://search.bilibili.com/all?keyword=%E5%93%AA%E4%B8%AAAI%E8%83%BD%E5%86%99%E5%87%BABUG%E6%9C%80%E5%A4%9A%E7%9A%84%E4%BB%A3%E7%A0%81",
+            "title": "DeepSeek预发布版新增聊天模式",
+            "url": "https://search.bilibili.com/all?keyword=DeepSeek%E9%A2%84%E5%8F%91%E5%B8%83%E7%89%88%E6%96%B0%E5%A2%9E%E8%81%8A%E5%A4%A9%E6%A8%A1%E5%BC%8F",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "羊年拜年纪预约正式启动",
-            "url": "https://search.bilibili.com/all?keyword=%E7%BE%8A%E5%B9%B4%E6%8B%9C%E5%B9%B4%E7%BA%AA%E9%A2%84%E7%BA%A6%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8",
+            "title": "黑豹让一追二翻盘绿龙挺进四强",
+            "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E8%B1%B9%E8%AE%A9%E4%B8%80%E8%BF%BD%E4%BA%8C%E7%BF%BB%E7%9B%98%E7%BB%BF%E9%BE%99%E6%8C%BA%E8%BF%9B%E5%9B%9B%E5%BC%BA",
             "hot": ""
           }
         ]
