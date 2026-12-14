@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T19:18:25.770Z",
+  "generatedAt": "2026-12-14T02:04:43.604Z",
   "edition": {
     "id": "ed_2026-12-14_morning",
     "slot": "morning",
     "slotName": "早报",
     "date": "2026-12-14",
-    "at": "2026-12-13T19:18:25.770Z",
+    "at": "2026-12-14T02:04:43.604Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,14 +14,14 @@
         "items": [
           {
             "rank": 1,
-            "title": "花花FMVP候选上榜",
-            "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E8%8A%B1FMVP%E5%80%99%E9%80%89%E4%B8%8A%E6%A6%9C%23&t=31&band_rank=1&Refer=top",
+            "title": "特朗普发文欢迎后补充专机抵达画面",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2%23&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "2026最具幸福感城市发布",
-            "url": "https://s.weibo.com/weibo?q=%232026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83%23&t=31&band_rank=2&Refer=top",
+            "title": "为什么睡眠不足反而建议锻炼",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E5%8F%8D%E8%80%8C%E5%BB%BA%E8%AE%AE%E9%94%BB%E7%82%BC%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
@@ -32,14 +32,14 @@
           },
           {
             "rank": 4,
-            "title": "雨果总决赛冠军",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%9B%A8%E6%9E%9C%E6%80%BB%E5%86%B3%E8%B5%9B%E5%86%A0%E5%86%9B%23&t=31&band_rank=4&Refer=top",
+            "title": "甘肃会宁5.8级地震",
+            "url": "https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "山东地震",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E5%9C%B0%E9%9C%87%23&t=31&band_rank=5&Refer=top",
+            "title": "甘肃会宁地震已致甘肃14人遇难",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "习近平抵达美国迈阿密",
-            "url": "https://www.douyin.com/hot/2803753",
+            "title": "俄外长拉夫罗夫抵达美国迈阿密",
+            "url": "https://www.douyin.com/hot/2803762",
             "hot": ""
           },
           {
             "rank": 2,
+            "title": "一起秒懂G20",
+            "url": "https://www.douyin.com/hot/2803757",
+            "hot": ""
+          },
+          {
+            "rank": 3,
             "title": "四个关键问题带你了解G20",
             "url": "https://www.douyin.com/hot/2803535",
             "hot": ""
           },
           {
-            "rank": 3,
-            "title": "穿了和穿搭是两回事",
-            "url": "https://www.douyin.com/hot/2799730",
-            "hot": ""
-          },
-          {
             "rank": 4,
-            "title": "共享中国高质量发展新机遇",
-            "url": "https://www.douyin.com/hot/2803536",
+            "title": "甘肃会宁地震已致14人遇难",
+            "url": "https://www.douyin.com/hot/2803910",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "真的没有一个人要吗",
-            "url": "https://www.douyin.com/hot/2802905",
+            "title": "水晶宫2:1击败曼联",
+            "url": "https://www.douyin.com/hot/2803758",
             "hot": ""
           }
         ]
@@ -86,26 +86,26 @@
         "items": [
           {
             "rank": 1,
-            "title": "Fallen时隔十年再捧Major冠军",
-            "url": "https://search.bilibili.com/all?keyword=Fallen%E6%97%B6%E9%9A%94%E5%8D%81%E5%B9%B4%E5%86%8D%E6%8D%A7Major%E5%86%A0%E5%86%9B",
+            "title": "甘肃会宁发生5.8级地震",
+            "url": "https://search.bilibili.com/all?keyword=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%8F%91%E7%94%9F5.8%E7%BA%A7%E5%9C%B0%E9%9C%87",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "数学家如何应对AI发明新工具",
-            "url": "https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E5%8F%91%E6%98%8E%E6%96%B0%E5%B7%A5%E5%85%B7",
+            "title": "molodoy获新加坡Major MVP",
+            "url": "https://search.bilibili.com/all?keyword=molodoy%E8%8E%B7%E6%96%B0%E5%8A%A0%E5%9D%A1Major%20MVP",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "G2战胜THE ONE 新加坡major",
-            "url": "https://search.bilibili.com/all?keyword=G2%20THE%20ONE",
+            "title": "雨果获WTT男单冠军",
+            "url": "https://search.bilibili.com/all?keyword=%E9%9B%A8%E6%9E%9C%E8%8E%B7WTT%E7%94%B7%E5%8D%95%E5%86%A0%E5%86%9B",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "火柴人VS索尼克",
-            "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E6%9F%B4%E4%BA%BAVS%E7%B4%A2%E5%B0%BC%E5%85%8B",
+            "title": "Fallen时隔十年再捧Major冠军",
+            "url": "https://search.bilibili.com/all?keyword=Fallen%E6%97%B6%E9%9A%94%E5%8D%81%E5%B9%B4%E5%86%8D%E6%8D%A7Major%E5%86%A0%E5%86%9B",
             "hot": ""
           },
           {
