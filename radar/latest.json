@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T10:53:39.905Z",
+  "generatedAt": "2026-12-14T21:17:34.069Z",
   "edition": {
-    "id": "ed_2026-12-14_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-14",
-    "at": "2026-12-14T10:53:39.905Z",
+    "id": "ed_2026-12-15_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2026-12-15",
+    "at": "2026-12-14T21:17:34.069Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "会宁5.8级地震已有62人遇难",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E5%B7%B2%E6%9C%8962%E4%BA%BA%E9%81%87%E9%9A%BE%23&t=31&band_rank=1&Refer=top",
+            "title": "儿子400元帽子被亲妈给牛犊戴上了",
+            "url": "https://s.weibo.com/weibo?q=%23%E5%84%BF%E5%AD%90400%E5%85%83%E5%B8%BD%E5%AD%90%E8%A2%AB%E4%BA%B2%E5%A6%88%E7%BB%99%E7%89%9B%E7%8A%8A%E6%88%B4%E4%B8%8A%E4%BA%86%23&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "明年起部分应税消费品征收环节后移",
-            "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E5%BA%94%E7%A8%8E%E6%B6%88%E8%B4%B9%E5%93%81%E5%BE%81%E6%94%B6%E7%8E%AF%E8%8A%82%E5%90%8E%E7%A7%BB%23&t=31&band_rank=2&Refer=top",
+            "title": "买车买首饰消费税新规来了",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "紧急拨付1.4亿元支持甘肃宁夏救灾",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE%23&t=31&band_rank=3&Refer=top",
+            "title": "外媒聚焦G20中国方案",
+            "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "爱奇艺副总裁发文感恩两京十五日",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E5%A5%87%E8%89%BA%E5%89%AF%E6%80%BB%E8%A3%81%E5%8F%91%E6%96%87%E6%84%9F%E6%81%A9%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%23&t=31&band_rank=4&Refer=top",
+            "title": "贾冰编辑记录",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E5%86%B0%E7%BC%96%E8%BE%91%E8%AE%B0%E5%BD%95%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "多家跨界车企退出造车",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E8%B7%A8%E7%95%8C%E8%BD%A6%E4%BC%81%E9%80%80%E5%87%BA%E9%80%A0%E8%BD%A6%23&t=31&band_rank=5&Refer=top",
+            "title": "黑人男子挑衅亚裔老兵挨回旋踢",
+            "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E4%BA%BA%E7%94%B7%E5%AD%90%E6%8C%91%E8%A1%85%E4%BA%9A%E8%A3%94%E8%80%81%E5%85%B5%E6%8C%A8%E5%9B%9E%E6%97%8B%E8%B8%A2%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "习近平对甘肃会宁地震作出重要指示",
-            "url": "https://www.douyin.com/hot/2804101",
-            "hot": ""
-          },
-          {
-            "rank": 2,
-            "title": "一起秒懂G20",
-            "url": "https://www.douyin.com/hot/2803757",
-            "hot": ""
-          },
-          {
-            "rank": 3,
             "title": "甘肃会宁救援持续进行中",
             "url": "https://www.douyin.com/hot/2805243",
             "hot": ""
           },
           {
+            "rank": 2,
+            "title": "请选择你的跨年穿搭",
+            "url": "https://www.douyin.com/hot/2804472",
+            "hot": ""
+          },
+          {
+            "rank": 3,
+            "title": "带你了解二十国集团",
+            "url": "https://www.douyin.com/hot/2805999",
+            "hot": ""
+          },
+          {
             "rank": 4,
-            "title": "水晶宫2:1击败曼联",
-            "url": "https://www.douyin.com/hot/2803758",
+            "title": "哈尔滨网红大雪人限定回归",
+            "url": "https://www.douyin.com/hot/2804220",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "武汉今晚将迎大到暴雪",
-            "url": "https://www.douyin.com/hot/2805208",
+            "title": "一条视频带你回顾2026",
+            "url": "https://www.douyin.com/hot/2805976",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "习近平对甘肃会宁地震作出重要指示",
-            "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+            "title": "习近平出席G20峰会",
+            "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "AI被断网还能赢职业棋手吗",
-            "url": "https://search.bilibili.com/all?keyword=AI%E8%A2%AB%E6%96%AD%E7%BD%91%E8%BF%98%E8%83%BD%E8%B5%A2%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E5%90%97",
+            "title": "DeepSeek Flash1214实测",
+            "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214%E5%AE%9E%E6%B5%8B",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "Lukxo LEV可以成为最强的队伍",
-            "url": "https://search.bilibili.com/all?keyword=Lukxo%20LEV%E5%8F%AF%E4%BB%A5%E6%88%90%E4%B8%BA%E6%9C%80%E5%BC%BA%E7%9A%84%E9%98%9F%E4%BC%8D",
+            "title": "文班46分15篮板8助攻实力有多强",
+            "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%8F%AD46%E5%88%8615%E7%AF%AE%E6%9D%BF8%E5%8A%A9%E6%94%BB%E5%AE%9E%E5%8A%9B%E6%9C%89%E5%A4%9A%E5%BC%BA",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "Jinggg 想让AG成为CN最好的队伍",
-            "url": "https://search.bilibili.com/all?keyword=Jinggg%20%E6%83%B3%E8%AE%A9AG%E6%88%90%E4%B8%BACN%E6%9C%80%E5%A5%BD%E7%9A%84%E9%98%9F%E4%BC%8D",
+            "title": "湘黔迎来大范围雨雪冰冻",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B9%98%E9%BB%94%E8%BF%8E%E6%9D%A5%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "拆解2026国产算力与大模型变局",
-            "url": "https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A32026%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%98%E5%B1%80",
+            "title": "窦文涛三人行限时合体聊黄仁勋",
+            "url": "https://search.bilibili.com/all?keyword=%E7%AA%A6%E6%96%87%E6%B6%9B%E4%B8%89%E4%BA%BA%E8%A1%8C%E9%99%90%E6%97%B6%E5%90%88%E4%BD%93%E8%81%8A%E9%BB%84%E4%BB%81%E5%8B%8B",
             "hot": ""
           }
         ]
