@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T00:34:15.682Z",
+  "generatedAt": "2026-12-16T04:48:44.773Z",
   "edition": {
-    "id": "ed_2026-12-16_morning",
-    "slot": "morning",
-    "slotName": "早报",
+    "id": "ed_2026-12-16_noon",
+    "slot": "noon",
+    "slotName": "午报",
     "date": "2026-12-16",
-    "at": "2026-12-16T00:34:15.682Z",
+    "at": "2026-12-16T04:48:44.773Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "新国标充电宝卖到400元",
-            "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83%23&t=31&band_rank=1&Refer=top",
+            "title": "钢铁侠 复活",
+            "url": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%20%E5%A4%8D%E6%B4%BB&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "红果免广告费变回原价谁还能用得起",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E8%B4%B9%E5%8F%98%E5%9B%9E%E5%8E%9F%E4%BB%B7%E8%B0%81%E8%BF%98%E8%83%BD%E7%94%A8%E5%BE%97%E8%B5%B7%23&t=31&band_rank=2&Refer=top",
+            "title": "2027KPL春季赛大名单",
+            "url": "https://s.weibo.com/weibo?q=2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%A4%A7%E5%90%8D%E5%8D%95&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "中国农产品进口的G20朋友圈",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88%23&t=31&band_rank=3&Refer=top",
+            "title": "2026大国重器名场面",
+            "url": "https://s.weibo.com/weibo?q=%232026%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%90%8D%E5%9C%BA%E9%9D%A2%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "原研药市场将发生哪些变化",
-            "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E7%A0%94%E8%8D%AF%E5%B8%82%E5%9C%BA%E5%B0%86%E5%8F%91%E7%94%9F%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&t=31&band_rank=4&Refer=top",
+            "title": "美国一公司宣布复活了灭绝万年的恐狼",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E5%A4%8D%E6%B4%BB%E4%BA%86%E7%81%AD%E7%BB%9D%E4%B8%87%E5%B9%B4%E7%9A%84%E6%81%90%E7%8B%BC%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "豆包APP图标更新",
-            "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85APP%E5%9B%BE%E6%A0%87%E6%9B%B4%E6%96%B0%23&t=31&band_rank=5&Refer=top",
+            "title": "咸鱼飞升",
+            "url": "https://s.weibo.com/weibo?q=%E5%92%B8%E9%B1%BC%E9%A3%9E%E5%8D%87&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -56,20 +56,20 @@
           },
           {
             "rank": 2,
-            "title": "国防部批日本推进新型军国主义",
-            "url": "https://www.douyin.com/hot/2808064",
+            "title": "我的年度总结是吃好玩好",
+            "url": "https://www.douyin.com/hot/2808252",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "G20经贸合作应因时而生与时俱进",
-            "url": "https://www.douyin.com/hot/2808791",
+            "title": "数看11月国民经济成绩单",
+            "url": "https://www.douyin.com/hot/2809982",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "我的年度总结是吃好玩好",
-            "url": "https://www.douyin.com/hot/2808252",
+            "title": "人类对于奶酪的开发不足1%",
+            "url": "https://www.douyin.com/hot/2808733",
             "hot": ""
           },
           {
@@ -92,26 +92,26 @@
           },
           {
             "rank": 2,
-            "title": "中美元首海湖庄园再相聚",
-            "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E5%86%8D%E7%9B%B8%E8%81%9A",
+            "title": "复联5烂番茄创系列最低",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%83%82%E7%95%AA%E8%8C%84%E5%88%9B%E7%B3%BB%E5%88%97%E6%9C%80%E4%BD%8E",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "76人崩盘责任到底在谁",
-            "url": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%B4%A9%E7%9B%98%E8%B4%A3%E4%BB%BB%E5%88%B0%E5%BA%95%E5%9C%A8%E8%B0%81",
+            "title": "浙大博士生称解决JEPA可信吗",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B5%99%E5%A4%A7%E5%8D%9A%E5%A3%AB%E7%94%9F%E7%A7%B0%E8%A7%A3%E5%86%B3JEPA%E5%8F%AF%E4%BF%A1%E5%90%97",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "从复联5看AI对电影行业的影响",
-            "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%A4%8D%E8%81%945%E7%9C%8BAI%E5%AF%B9%E7%94%B5%E5%BD%B1%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%B1%E5%93%8D",
+            "title": "莱文特的数学成果能超过OpenAI吗",
+            "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "OpenAI宣称攻克了比尔猜想",
-            "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3",
+            "title": "主流大模型围观GPT6.3Astra",
+            "url": "https://search.bilibili.com/all?keyword=%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B4%E8%A7%82GPT6.3Astra",
             "hot": ""
           }
         ]
