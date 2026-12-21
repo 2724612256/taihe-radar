@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-21_morning",
+  "slot": "morning",
+  "slotName": "早报",
+  "date": "2026-12-21",
+  "at": "2026-12-21T02:24:00.657Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "上海出租车司机称收入明显增加",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "多位艺人没绷住",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%E6%B2%A1%E7%BB%B7%E4%BD%8F&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "我国培育壮大高质量发展增长极",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E5%9F%B9%E8%82%B2%E5%A3%AE%E5%A4%A7%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%A2%9E%E9%95%BF%E6%9E%81%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "花3万多装的楼梯像满地掉头发",
+          "url": "https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "老虎踩塌冰面乱七八糟地跑了",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "87版红楼梦晴雯扮演者安雯去世",
+          "url": "https://www.douyin.com/hot/2822347",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "吴宜泽9:3击败周跃龙夺冠",
+          "url": "https://www.douyin.com/hot/2822391",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "我国投资结构不断优化",
+          "url": "https://www.douyin.com/hot/2822855",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "阿森纳3:2击败曼联",
+          "url": "https://www.douyin.com/hot/2822494",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "冬至最想吃的饺子belike",
+          "url": "https://www.douyin.com/hot/2820772",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "来看年度挚爱想对你说的话",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9D%A5%E7%9C%8B%E5%B9%B4%E5%BA%A6%E6%8C%9A%E7%88%B1%E6%83%B3%E5%AF%B9%E4%BD%A0%E8%AF%B4%E7%9A%84%E8%AF%9D",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "s1mple率队横扫天禄夺冠",
+          "url": "https://search.bilibili.com/all?keyword=s1mple%E7%8E%87%E9%98%9F%E6%A8%AA%E6%89%AB%E5%A4%A9%E7%A6%84%E5%A4%BA%E5%86%A0",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "曼联跌至英超垫底",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E8%B7%8C%E8%87%B3%E8%8B%B1%E8%B6%85%E5%9E%AB%E5%BA%95",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "87版红楼梦晴雯扮演者去世",
+          "url": "https://search.bilibili.com/all?keyword=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "阿森纳3-2曼联",
+          "url": "https://search.bilibili.com/all?keyword=%E9%98%BF%E6%A3%AE%E7%BA%B33-2%E6%9B%BC%E8%81%94",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
