@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T11:45:59.296Z",
+  "generatedAt": "2026-12-24T17:23:22.431Z",
   "edition": {
-    "id": "ed_2026-12-24_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-24",
-    "at": "2026-12-24T11:45:59.296Z",
+    "id": "ed_2026-12-25_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2026-12-25",
+    "at": "2026-12-24T17:23:22.431Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "AI一天 人间一年",
-            "url": "https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9%20%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4&t=31&band_rank=1&Refer=top",
+            "title": "PEL",
+            "url": "https://s.weibo.com/weibo?q=PEL&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "腾讯龙虾只活了9个月",
-            "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23&t=31&band_rank=2&Refer=top",
+            "title": "卫健局介入15岁少年做CT摔落后身亡",
+            "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "小包裹澎湃发展新活力",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%8C%85%E8%A3%B9%E6%BE%8E%E6%B9%83%E5%8F%91%E5%B1%95%E6%96%B0%E6%B4%BB%E5%8A%9B%23&t=31&band_rank=3&Refer=top",
+            "title": "让世界看见我们的节日",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A9%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%E6%88%91%E4%BB%AC%E7%9A%84%E8%8A%82%E6%97%A5%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "央视起底社保挂靠代缴",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23&t=31&band_rank=4&Refer=top",
+            "title": "PEL退票公告",
+            "url": "https://s.weibo.com/weibo?q=%23PEL%E9%80%80%E7%A5%A8%E5%85%AC%E5%91%8A%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "学生之间AI的使用差距已经拉开了",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E4%B9%8B%E9%97%B4AI%E7%9A%84%E4%BD%BF%E7%94%A8%E5%B7%AE%E8%B7%9D%E5%B7%B2%E7%BB%8F%E6%8B%89%E5%BC%80%E4%BA%86%23&t=31&band_rank=5&Refer=top",
+            "title": "难怪女明星无论多瘦脸都是饱满的",
+            "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
+            "title": "人民日报：“经济寒冬论”是流感病毒",
+            "url": "https://www.douyin.com/hot/2832258",
+            "hot": ""
+          },
+          {
+            "rank": 2,
+            "title": "北民大四学生回应高速救火",
+            "url": "https://www.douyin.com/hot/2832662",
+            "hot": ""
+          },
+          {
+            "rank": 3,
+            "title": "2026年这些纪录被刷新",
+            "url": "https://www.douyin.com/hot/2831726",
+            "hot": ""
+          },
+          {
+            "rank": 4,
             "title": "俄乌节日停火正式启动",
             "url": "https://www.douyin.com/hot/2830678",
             "hot": ""
           },
           {
-            "rank": 2,
-            "title": "今晚24时油价将下调",
-            "url": "https://www.douyin.com/hot/2831190",
-            "hot": ""
-          },
-          {
-            "rank": 3,
-            "title": "2026年全年粮食收购量达4亿吨",
-            "url": "https://www.douyin.com/hot/2831141",
-            "hot": ""
-          },
-          {
-            "rank": 4,
-            "title": "杜兰特率火箭大胜76人",
-            "url": "https://www.douyin.com/hot/2831072",
-            "hot": ""
-          },
-          {
             "rank": 5,
-            "title": "新闻联播",
-            "url": "https://www.douyin.com/hot/2832335",
+            "title": "浙BA苍南81:77再胜宁波晋级",
+            "url": "https://www.douyin.com/hot/2832300",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "沈腾斯内普与魁地奇比赛",
-            "url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%E6%96%AF%E5%86%85%E6%99%AE%E4%B8%8E%E9%AD%81%E5%9C%B0%E5%A5%87%E6%AF%94%E8%B5%9B",
+            "title": "LPDDR5被做成PC内存条",
+            "url": "https://search.bilibili.com/all?keyword=LPDDR5%E8%A2%AB%E5%81%9A%E6%88%90PC%E5%86%85%E5%AD%98%E6%9D%A1",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "多模态模型Hy4.1 flash开源",
-            "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8BHy4.1%20flash%E5%BC%80%E6%BA%90",
-            "hot": ""
-          },
-          {
-            "rank": 3,
             "title": "BLG官宣Bin续约两年",
             "url": "https://search.bilibili.com/all?keyword=BLG%E5%AE%98%E5%AE%A3Bin%E7%BB%AD%E7%BA%A6%E4%B8%A4%E5%B9%B4",
             "hot": ""
           },
           {
+            "rank": 3,
+            "title": "剧版哈利波特幕后花絮",
+            "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%B9%95%E5%90%8E%E8%8A%B1%E7%B5%AE",
+            "hot": ""
+          },
+          {
             "rank": 4,
-            "title": "用AI制作咒术回战真结局",
-            "url": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80",
+            "title": "AI集体结婚的真相是什么",
+            "url": "https://search.bilibili.com/all?keyword=AI%E9%9B%86%E4%BD%93%E7%BB%93%E5%A9%9A%E7%9A%84%E7%9C%9F%E7%9B%B8%E6%98%AF%E4%BB%80%E4%B9%88",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "三国志王道天下公测视频",
-            "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E5%9B%BD%E5%BF%97%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B%E5%85%AC%E6%B5%8B%E8%A7%86%E9%A2%91",
+            "title": "特朗普拟收购美红十字会总部",
+            "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%9F%E6%94%B6%E8%B4%AD%E7%BE%8E%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8",
             "hot": ""
           }
         ]
