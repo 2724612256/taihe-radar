@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-24_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-12-24",
+  "at": "2026-12-24T11:45:59.296Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "AI一天 人间一年",
+          "url": "https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9%20%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "腾讯龙虾只活了9个月",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "小包裹澎湃发展新活力",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%8C%85%E8%A3%B9%E6%BE%8E%E6%B9%83%E5%8F%91%E5%B1%95%E6%96%B0%E6%B4%BB%E5%8A%9B%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "央视起底社保挂靠代缴",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "学生之间AI的使用差距已经拉开了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E4%B9%8B%E9%97%B4AI%E7%9A%84%E4%BD%BF%E7%94%A8%E5%B7%AE%E8%B7%9D%E5%B7%B2%E7%BB%8F%E6%8B%89%E5%BC%80%E4%BA%86%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "俄乌节日停火正式启动",
+          "url": "https://www.douyin.com/hot/2830678",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "今晚24时油价将下调",
+          "url": "https://www.douyin.com/hot/2831190",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "2026年全年粮食收购量达4亿吨",
+          "url": "https://www.douyin.com/hot/2831141",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "杜兰特率火箭大胜76人",
+          "url": "https://www.douyin.com/hot/2831072",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "新闻联播",
+          "url": "https://www.douyin.com/hot/2832335",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "沈腾斯内普与魁地奇比赛",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%E6%96%AF%E5%86%85%E6%99%AE%E4%B8%8E%E9%AD%81%E5%9C%B0%E5%A5%87%E6%AF%94%E8%B5%9B",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "多模态模型Hy4.1 flash开源",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8BHy4.1%20flash%E5%BC%80%E6%BA%90",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "BLG官宣Bin续约两年",
+          "url": "https://search.bilibili.com/all?keyword=BLG%E5%AE%98%E5%AE%A3Bin%E7%BB%AD%E7%BA%A6%E4%B8%A4%E5%B9%B4",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "用AI制作咒术回战真结局",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "三国志王道天下公测视频",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E5%9B%BD%E5%BF%97%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B%E5%85%AC%E6%B5%8B%E8%A7%86%E9%A2%91",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
