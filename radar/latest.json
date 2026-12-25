@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T11:40:37.446Z",
+  "generatedAt": "2026-12-25T17:18:00.401Z",
   "edition": {
-    "id": "ed_2026-12-25_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-25",
-    "at": "2026-12-25T11:40:37.446Z",
+    "id": "ed_2026-12-26_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2026-12-26",
+    "at": "2026-12-25T17:18:00.401Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "人民日报评上海打车新规",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23&t=31&band_rank=1&Refer=top",
+            "title": "后会友期节目组太傲慢了",
+            "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "马斯克称日本正走向消亡",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+            "title": "麦当劳回应河南餐厅暂停营业",
+            "url": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "三十项举措护航民营经济高质量发展",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E5%8D%81%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23&t=31&band_rank=3&Refer=top",
+            "title": "人民日报评上海打车新规",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "一诺戈娅FMVP皮肤即将上线",
-            "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%AF%BA%E6%88%88%E5%A8%85FMVP%E7%9A%AE%E8%82%A4%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF&t=31&band_rank=4&Refer=top",
+            "title": "金晨曾回应庆余年2叶灵儿换角事件",
+            "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "雷军直播被问什么时候造火箭",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%A2%AB%E9%97%AE%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%80%A0%E7%81%AB%E7%AE%AD%23&t=31&band_rank=5&Refer=top",
+            "title": "后会友期 芒果赚翻了",
+            "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "鸣潮二创已经卷到做电影了",
-            "url": "https://www.douyin.com/hot/2832598",
+            "title": "俄乌互指对方违反停火规定",
+            "url": "https://www.douyin.com/hot/2833762",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "蒙古国11省遭遇白灾极端天气",
-            "url": "https://www.douyin.com/hot/2832981",
+            "title": "热雪新疆e起来",
+            "url": "https://www.douyin.com/hot/2834972",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "平陆运河通航百日亮眼成绩单",
-            "url": "https://www.douyin.com/hot/2833999",
-            "hot": ""
-          },
-          {
-            "rank": 4,
             "title": "查看你的抖音2026年度回忆",
             "url": "https://www.douyin.com/hot/2833512",
             "hot": ""
           },
           {
+            "rank": 4,
+            "title": "王者荣耀S46新赛季优化汇总",
+            "url": "https://www.douyin.com/hot/2834708",
+            "hot": ""
+          },
+          {
             "rank": 5,
-            "title": "新闻联播",
-            "url": "https://www.douyin.com/hot/2834756",
+            "title": "央行：完善资本市场稳市机制",
+            "url": "https://www.douyin.com/hot/2834703",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "内存SSD降价有多猛",
-            "url": "https://search.bilibili.com/all?keyword=%E5%86%85%E5%AD%98SSD%E9%99%8D%E4%BB%B7%E6%9C%89%E5%A4%9A%E7%8C%9B",
+            "title": "绿龙官宣下放zont1x",
+            "url": "https://search.bilibili.com/all?keyword=%E7%BB%BF%E9%BE%99%E5%AE%98%E5%AE%A3%E4%B8%8B%E6%94%BEzont1x",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "谷歌Antigravity正式支持中文",
-            "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAntigravity%E6%AD%A3%E5%BC%8F%E6%94%AF%E6%8C%81%E4%B8%AD%E6%96%87",
+            "title": "剧版哈利波特首播好看吗",
+            "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E9%A6%96%E6%92%AD%E5%A5%BD%E7%9C%8B%E5%90%97",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "Diable 用精彩的比赛回报大家",
-            "url": "https://search.bilibili.com/all?keyword=Diable%20%E7%94%A8%E7%B2%BE%E5%BD%A9%E7%9A%84%E6%AF%94%E8%B5%9B%E5%9B%9E%E6%8A%A5%E5%A4%A7%E5%AE%B6",
+            "title": "TLC闪存累计下跌60%",
+            "url": "https://search.bilibili.com/all?keyword=TLC%E9%97%AA%E5%AD%98%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%B7%8C60%25",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "晓艳魔咒学开课",
-            "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
+            "title": "还原复联5终极真相",
+            "url": "https://search.bilibili.com/all?keyword=%E8%BF%98%E5%8E%9F%E5%A4%8D%E8%81%945%E7%BB%88%E6%9E%81%E7%9C%9F%E7%9B%B8",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "UP主蛋黄派突击探班BLG",
-            "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%9B%8B%E9%BB%84%E6%B4%BE%E7%AA%81%E5%87%BB%E6%8E%A2%E7%8F%ADBLG",
+            "title": "局部暴雪来了",
+            "url": "https://search.bilibili.com/all?keyword=%E5%B1%80%E9%83%A8%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86",
             "hot": ""
           }
         ]
