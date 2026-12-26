@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-26_noon",
+  "slot": "noon",
+  "slotName": "午报",
+  "date": "2026-12-26",
+  "at": "2026-12-26T03:12:01.934Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "后会友期节目组太傲慢了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "在编教师直播间大肆宣扬教师身份",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E7%9B%B4%E6%92%AD%E9%97%B4%E5%A4%A7%E8%82%86%E5%AE%A3%E6%89%AC%E6%95%99%E5%B8%88%E8%BA%AB%E4%BB%BD%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "30项硬举措护航民营经济",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "詹姆斯vs詹姆斯",
+          "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "76人大胜湖人",
+          "url": "https://www.douyin.com/hot/2835689",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "NBA首次上演詹姆斯父子对决",
+          "url": "https://www.douyin.com/hot/2835827",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "推动消费扩容提质",
+          "url": "https://www.douyin.com/hot/2835796",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "北京地铁22号线通车运营",
+          "url": "https://www.douyin.com/hot/2835508",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "Coke杯四强出炉复活投票开启",
+          "url": "https://www.douyin.com/hot/2835256",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "美国芯片法案有何影响",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "NBA历史首次父子对决",
+          "url": "https://search.bilibili.com/all?keyword=NBA%E5%8E%86%E5%8F%B2%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "是谁还没生成B站年度报告",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E7%94%9F%E6%88%90B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "雷神回应被毁灭博士反杀",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%B7%E7%A5%9E%E5%9B%9E%E5%BA%94%E8%A2%AB%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E5%8F%8D%E6%9D%80",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "人类数学协会成员对AI态度发生转变",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%BA%E7%B1%BB%E6%95%B0%E5%AD%A6%E5%8D%8F%E4%BC%9A%E6%88%90%E5%91%98%E5%AF%B9AI%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F%E8%BD%AC%E5%8F%98",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}

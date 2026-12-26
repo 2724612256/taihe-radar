@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T17:18:00.401Z",
+  "generatedAt": "2026-12-26T03:12:01.934Z",
   "edition": {
-    "id": "ed_2026-12-26_morning",
-    "slot": "morning",
-    "slotName": "早报",
+    "id": "ed_2026-12-26_noon",
+    "slot": "noon",
+    "slotName": "午报",
     "date": "2026-12-26",
-    "at": "2026-12-25T17:18:00.401Z",
+    "at": "2026-12-26T03:12:01.934Z",
     "platforms": [
       {
         "key": "weibo",
@@ -20,26 +20,26 @@
           },
           {
             "rank": 2,
-            "title": "麦当劳回应河南餐厅暂停营业",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23&t=31&band_rank=2&Refer=top",
+            "title": "在编教师直播间大肆宣扬教师身份",
+            "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E7%9B%B4%E6%92%AD%E9%97%B4%E5%A4%A7%E8%82%86%E5%AE%A3%E6%89%AC%E6%95%99%E5%B8%88%E8%BA%AB%E4%BB%BD%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "人民日报评上海打车新规",
-            "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23&t=31&band_rank=3&Refer=top",
+            "title": "30项硬举措护航民营经济",
+            "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "金晨曾回应庆余年2叶灵儿换角事件",
-            "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=4&Refer=top",
+            "title": "詹姆斯vs詹姆斯",
+            "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "后会友期 芒果赚翻了",
-            "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86&t=31&band_rank=5&Refer=top",
+            "title": "中国AI公司拒绝向Anthropic授权",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "俄乌互指对方违反停火规定",
-            "url": "https://www.douyin.com/hot/2833762",
+            "title": "76人大胜湖人",
+            "url": "https://www.douyin.com/hot/2835689",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "热雪新疆e起来",
-            "url": "https://www.douyin.com/hot/2834972",
+            "title": "NBA首次上演詹姆斯父子对决",
+            "url": "https://www.douyin.com/hot/2835827",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "查看你的抖音2026年度回忆",
-            "url": "https://www.douyin.com/hot/2833512",
+            "title": "推动消费扩容提质",
+            "url": "https://www.douyin.com/hot/2835796",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "王者荣耀S46新赛季优化汇总",
-            "url": "https://www.douyin.com/hot/2834708",
+            "title": "北京地铁22号线通车运营",
+            "url": "https://www.douyin.com/hot/2835508",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "央行：完善资本市场稳市机制",
-            "url": "https://www.douyin.com/hot/2834703",
+            "title": "Coke杯四强出炉复活投票开启",
+            "url": "https://www.douyin.com/hot/2835256",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "绿龙官宣下放zont1x",
-            "url": "https://search.bilibili.com/all?keyword=%E7%BB%BF%E9%BE%99%E5%AE%98%E5%AE%A3%E4%B8%8B%E6%94%BEzont1x",
+            "title": "美国芯片法案有何影响",
+            "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "剧版哈利波特首播好看吗",
-            "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E9%A6%96%E6%92%AD%E5%A5%BD%E7%9C%8B%E5%90%97",
+            "title": "NBA历史首次父子对决",
+            "url": "https://search.bilibili.com/all?keyword=NBA%E5%8E%86%E5%8F%B2%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "TLC闪存累计下跌60%",
-            "url": "https://search.bilibili.com/all?keyword=TLC%E9%97%AA%E5%AD%98%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%B7%8C60%25",
+            "title": "是谁还没生成B站年度报告",
+            "url": "https://search.bilibili.com/all?keyword=%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E7%94%9F%E6%88%90B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "还原复联5终极真相",
-            "url": "https://search.bilibili.com/all?keyword=%E8%BF%98%E5%8E%9F%E5%A4%8D%E8%81%945%E7%BB%88%E6%9E%81%E7%9C%9F%E7%9B%B8",
+            "title": "雷神回应被毁灭博士反杀",
+            "url": "https://search.bilibili.com/all?keyword=%E9%9B%B7%E7%A5%9E%E5%9B%9E%E5%BA%94%E8%A2%AB%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E5%8F%8D%E6%9D%80",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "局部暴雪来了",
-            "url": "https://search.bilibili.com/all?keyword=%E5%B1%80%E9%83%A8%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86",
+            "title": "人类数学协会成员对AI态度发生转变",
+            "url": "https://search.bilibili.com/all?keyword=%E4%BA%BA%E7%B1%BB%E6%95%B0%E5%AD%A6%E5%8D%8F%E4%BC%9A%E6%88%90%E5%91%98%E5%AF%B9AI%E6%80%81%E5%BA%A6%E5%8F%91%E7%94%9F%E8%BD%AC%E5%8F%98",
             "hot": ""
           }
         ]
