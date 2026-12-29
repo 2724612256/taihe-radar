@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-29_evening",
+  "slot": "evening",
+  "slotName": "晚报",
+  "date": "2026-12-29",
+  "at": "2026-12-29T12:52:08.333Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "美顺与长生",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "黑客开始偷个人银行账户的钱了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E5%AE%A2%E5%BC%80%E5%A7%8B%E5%81%B7%E4%B8%AA%E4%BA%BA%E9%93%B6%E8%A1%8C%E8%B4%A6%E6%88%B7%E7%9A%84%E9%92%B1%E4%BA%86%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "2026中国人解锁了这些成就",
+          "url": "https://s.weibo.com/weibo?q=%232026%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%A7%A3%E9%94%81%E4%BA%86%E8%BF%99%E4%BA%9B%E6%88%90%E5%B0%B1%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "蒯曼父亲发文感谢贵人",
+          "url": "https://s.weibo.com/weibo?q=%E8%92%AF%E6%9B%BC%E7%88%B6%E4%BA%B2%E5%8F%91%E6%96%87%E6%84%9F%E8%B0%A2%E8%B4%B5%E4%BA%BA&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "发现AI的浓度越来越高了",
+          "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "美军袭古巴触发全美反战示威",
+          "url": "https://www.douyin.com/hot/2843175",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "晒晒我的年度妆容盘点",
+          "url": "https://www.douyin.com/hot/2840982",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "节前消费市场热起来了",
+          "url": "https://www.douyin.com/hot/2844159",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "回顾2026中国航天高燃瞬间",
+          "url": "https://www.douyin.com/hot/2843147",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "跨年夜跟着烟花环游世界",
+          "url": "https://www.douyin.com/hot/2841275",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "AI解题当量超十个黎曼猜想",
+          "url": "https://search.bilibili.com/all?keyword=AI%E8%A7%A3%E9%A2%98%E5%BD%93%E9%87%8F%E8%B6%85%E5%8D%81%E4%B8%AA%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "终末地周年庆暨2.0前瞻",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E5%91%A8%E5%B9%B4%E5%BA%86%E6%9A%A82.0%E5%89%8D%E7%9E%BB",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "匿名帐号发布1816万行Lean代码",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8C%BF%E5%90%8D%E5%B8%90%E5%8F%B7%E5%8F%91%E5%B8%831816%E4%B8%87%E8%A1%8CLean%E4%BB%A3%E7%A0%81",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "中国好声音但唐诗宋词",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E4%BD%86%E5%94%90%E8%AF%97%E5%AE%8B%E8%AF%8D",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "终末地2.0版本PV",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B02.0%E7%89%88%E6%9C%ACPV",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
