@@ -1,0 +1,117 @@
+{
+  "id": "ed_2026-12-29_noon",
+  "slot": "noon",
+  "slotName": "午报",
+  "date": "2026-12-29",
+  "at": "2026-12-29T04:46:13.418Z",
+  "platforms": [
+    {
+      "key": "weibo",
+      "name": "微博",
+      "items": [
+        {
+          "rank": 1,
+          "title": "多地宣布结婚发钱了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "王牌对王牌10官宣海报",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C10%E5%AE%98%E5%AE%A3%E6%B5%B7%E6%8A%A5%23&t=31&band_rank=2&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "120秒听见中国向上的力量",
+          "url": "https://s.weibo.com/weibo?q=%23120%E7%A7%92%E5%90%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E5%8A%9B%E9%87%8F%23&t=31&band_rank=3&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "现发节目组疑似内涵金晨",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%91%E8%8A%82%E7%9B%AE%E7%BB%84%E7%96%91%E4%BC%BC%E5%86%85%E6%B6%B5%E9%87%91%E6%99%A8%23&t=31&band_rank=4&Refer=top",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "后会友期 调解之后变成仇人",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%B0%83%E8%A7%A3%E4%B9%8B%E5%90%8E%E5%8F%98%E6%88%90%E4%BB%87%E4%BA%BA&t=31&band_rank=5&Refer=top",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "douyin",
+      "name": "抖音",
+      "items": [
+        {
+          "rank": 1,
+          "title": "马克龙谴责美袭击古巴特朗普回怼",
+          "url": "https://www.douyin.com/hot/2842554",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "跨年夜跟着烟花环游世界",
+          "url": "https://www.douyin.com/hot/2841275",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "120秒听见中国向上的力量",
+          "url": "https://www.douyin.com/hot/2842072",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "跨年专属美味请趁热签收",
+          "url": "https://www.douyin.com/hot/2840892",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "美军为何要打古巴哈瓦那",
+          "url": "https://www.douyin.com/hot/2841539",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "key": "bilibili",
+      "name": "B站",
+      "items": [
+        {
+          "rank": 1,
+          "title": "英国民众抗议美国对古巴军事行动",
+          "url": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E5%9B%BD%E6%B0%91%E4%BC%97%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
+          "hot": ""
+        },
+        {
+          "rank": 2,
+          "title": "B站原神数据报告回顾",
+          "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E5%8E%9F%E7%A5%9E%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A%E5%9B%9E%E9%A1%BE",
+          "hot": ""
+        },
+        {
+          "rank": 3,
+          "title": "C罗呼吁各国领袖停止战争",
+          "url": "https://search.bilibili.com/all?keyword=C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
+          "hot": ""
+        },
+        {
+          "rank": 4,
+          "title": "Keshi入队专访",
+          "url": "https://search.bilibili.com/all?keyword=Keshi%E5%85%A5%E9%98%9F%E4%B8%93%E8%AE%BF",
+          "hot": ""
+        },
+        {
+          "rank": 5,
+          "title": "Kimi首个Flash模型正式上线",
+          "url": "https://search.bilibili.com/all?keyword=Kimi%E9%A6%96%E4%B8%AAFlash%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF",
+          "hot": ""
+        }
+      ]
+    }
+  ]
+}
