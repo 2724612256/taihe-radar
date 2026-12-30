@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:02:59.804Z",
+  "generatedAt": "2026-12-30T17:52:21.754Z",
   "edition": {
-    "id": "ed_2026-12-30_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-30",
-    "at": "2026-12-30T12:02:59.804Z",
+    "id": "ed_2026-12-31_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2026-12-31",
+    "at": "2026-12-30T17:52:21.754Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "女子公筷吃散装区面食超市整盆销毁",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%85%AC%E7%AD%B7%E5%90%83%E6%95%A3%E8%A3%85%E5%8C%BA%E9%9D%A2%E9%A3%9F%E8%B6%85%E5%B8%82%E6%95%B4%E7%9B%86%E9%94%80%E6%AF%81%23&t=31&band_rank=1&Refer=top",
+            "title": "现在就出发",
+            "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "福建省纪委原书记魏晓奎被查",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5%23&t=31&band_rank=2&Refer=top",
+            "title": "美顺与长生作者没等到开播",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "China热词照见开放中国",
-            "url": "https://s.weibo.com/weibo?q=%23China%E7%83%AD%E8%AF%8D%E7%85%A7%E8%A7%81%E5%BC%80%E6%94%BE%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=3&Refer=top",
+            "title": "2027年这些新规将影响你我",
+            "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "美团因拼好饭违规被罚200万",
-            "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%A2%E5%9B%A0%E6%8B%BC%E5%A5%BD%E9%A5%AD%E8%BF%9D%E8%A7%84%E8%A2%AB%E7%BD%9A200%E4%B8%87&t=31&band_rank=4&Refer=top",
+            "title": "科技巨头承认破坏性扫描纸质书训练AI",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "小米",
-            "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3&t=31&band_rank=5&Refer=top",
+            "title": "苏醒夸青稚白小纯",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E5%A4%B8%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,8 +50,8 @@
         "items": [
           {
             "rank": 1,
-            "title": "追梦结束14年勇士生涯",
-            "url": "https://www.douyin.com/hot/2844693",
+            "title": "总台央视跨年晚会来了",
+            "url": "https://www.douyin.com/hot/2846331",
             "hot": ""
           },
           {
@@ -62,20 +62,20 @@
           },
           {
             "rank": 3,
-            "title": "我国财政金融促内需组合拳来了",
-            "url": "https://www.douyin.com/hot/2845899",
+            "title": "明年“国补”继续",
+            "url": "https://www.douyin.com/hot/2846889",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "洪磊任外交部副部长",
-            "url": "https://www.douyin.com/hot/2846374",
+            "title": "后来就2027了",
+            "url": "https://www.douyin.com/hot/2845555",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "2027KPL春季赛开战",
-            "url": "https://www.douyin.com/hot/2846336",
+            "title": "追梦结束14年勇士生涯",
+            "url": "https://www.douyin.com/hot/2844693",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "成都AG超玩会战胜长沙TES.A KPL",
-            "url": "https://search.bilibili.com/all?keyword=%E6%88%90%E9%83%BDAG%E8%B6%85%E7%8E%A9%E4%BC%9A%20%E9%95%BF%E6%B2%99TES.A",
+            "title": "重庆狼队战胜北京WB KPL",
+            "url": "https://search.bilibili.com/all?keyword=%E9%87%8D%E5%BA%86%E7%8B%BC%E9%98%9F%20%E5%8C%97%E4%BA%ACWB",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "詹姆斯率76人狂胜国王43分",
-            "url": "https://search.bilibili.com/all?keyword=%E8%A9%B9%E5%A7%86%E6%96%AF%E7%8E%8776%E4%BA%BA%E7%8B%82%E8%83%9C%E5%9B%BD%E7%8E%8B43%E5%88%86",
+            "title": "多款RTX显卡实现开核",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%AC%BERTX%E6%98%BE%E5%8D%A1%E5%AE%9E%E7%8E%B0%E5%BC%80%E6%A0%B8",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "于谦祝你2027新年必发财",
-            "url": "https://search.bilibili.com/all?keyword=%E4%BA%8E%E8%B0%A6%E7%A5%9D%E4%BD%A02027%E6%96%B0%E5%B9%B4%E5%BF%85%E5%8F%91%E8%B4%A2",
+            "title": "黎曼猜想成国产AI训练素材",
+            "url": "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%88%90%E5%9B%BD%E4%BA%A7AI%E8%AE%AD%E7%BB%83%E7%B4%A0%E6%9D%90",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "原神特别EP雪落MV",
-            "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E7%89%B9%E5%88%ABEP%E9%9B%AA%E8%90%BDMV",
+            "title": "浓眉加盟后的勇士有多强",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%90%8E%E7%9A%84%E5%8B%87%E5%A3%AB%E6%9C%89%E5%A4%9A%E5%BC%BA",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "切尔诺贝利现在怎么样了",
-            "url": "https://search.bilibili.com/all?keyword=%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9%E7%8E%B0%E5%9C%A8%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+            "title": "B站跨晚终极预告来了",
+            "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%BB%88%E6%9E%81%E9%A2%84%E5%91%8A%E6%9D%A5%E4%BA%86",
             "hot": ""
           }
         ]
