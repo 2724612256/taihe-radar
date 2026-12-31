@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:32:34.010Z",
+  "generatedAt": "2026-12-31T17:59:41.719Z",
   "edition": {
-    "id": "ed_2026-12-31_evening",
-    "slot": "evening",
-    "slotName": "晚报",
-    "date": "2026-12-31",
-    "at": "2026-12-31T12:32:34.010Z",
+    "id": "ed_2027-01-01_morning",
+    "slot": "morning",
+    "slotName": "早报",
+    "date": "2027-01-01",
+    "at": "2026-12-31T17:59:41.719Z",
     "platforms": [
       {
         "key": "weibo",
@@ -20,26 +20,26 @@
           },
           {
             "rank": 2,
-            "title": "湖南卫视跨年演唱会",
-            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A&t=31&band_rank=2&Refer=top",
+            "title": "新年快乐",
+            "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "带上2026的底气奔向2027",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E4%B8%8A2026%E7%9A%84%E5%BA%95%E6%B0%94%E5%A5%94%E5%90%912027%23&t=31&band_rank=3&Refer=top",
+            "title": "2027新年贺词金句",
+            "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "祝大家三阳开泰四时呈祥",
-            "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E5%A4%A7%E5%AE%B6%E4%B8%89%E9%98%B3%E5%BC%80%E6%B3%B0%E5%9B%9B%E6%97%B6%E5%91%88%E7%A5%A5%23&t=31&band_rank=4&Refer=top",
+            "title": "2027壁纸",
+            "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "央视跨晚节目单堪比春晚",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E6%99%9A%E8%8A%82%E7%9B%AE%E5%8D%95%E5%A0%AA%E6%AF%94%E6%98%A5%E6%99%9A%23&t=31&band_rank=5&Refer=top",
+            "title": "湖南卫视30年母带",
+            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -62,20 +62,20 @@
           },
           {
             "rank": 3,
-            "title": "节前消费市场热起来了",
-            "url": "https://www.douyin.com/hot/2848771",
+            "title": "带着热爱和期许一起奔赴2027",
+            "url": "https://www.douyin.com/hot/2849937",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "新年贺词的暖心话",
-            "url": "https://www.douyin.com/hot/2849753",
+            "title": "想看看你的跨年IP",
+            "url": "https://www.douyin.com/hot/2848747",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "2027全国两会召开时间",
-            "url": "https://www.douyin.com/hot/2848925",
+            "title": "好好生活的你就很了不起",
+            "url": "https://www.douyin.com/hot/2848543",
             "hot": ""
           }
         ]
@@ -92,14 +92,14 @@
           },
           {
             "rank": 2,
-            "title": "2026最美的夜B站跨年晚会",
-            "url": "https://search.bilibili.com/all?keyword=b%E7%AB%99%E8%B7%A8%E6%99%9A",
+            "title": "B站跨年晚会全程回顾",
+            "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "6代铠甲勇士齐聚B站跨年",
-            "url": "https://search.bilibili.com/all?keyword=6%E4%BB%A3%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E9%BD%90%E8%81%9AB%E7%AB%99%E8%B7%A8%E5%B9%B4",
+            "title": "黄霄雲开嗓把我送回索拉里斯",
+            "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E9%9C%84%E9%9B%B2%E5%BC%80%E5%97%93%E6%8A%8A%E6%88%91%E9%80%81%E5%9B%9E%E7%B4%A2%E6%8B%89%E9%87%8C%E6%96%AF",
             "hot": ""
           },
           {
@@ -110,8 +110,8 @@
           },
           {
             "rank": 5,
-            "title": "央视跨年晚会节目单",
-            "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95",
+            "title": "央视2026新闻年鉴",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%862026%E6%96%B0%E9%97%BB%E5%B9%B4%E9%89%B4",
             "hot": ""
           }
         ]
