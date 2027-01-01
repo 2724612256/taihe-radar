@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T17:59:41.719Z",
+  "generatedAt": "2027-01-01T03:52:57.345Z",
   "edition": {
-    "id": "ed_2027-01-01_morning",
-    "slot": "morning",
-    "slotName": "早报",
+    "id": "ed_2027-01-01_noon",
+    "slot": "noon",
+    "slotName": "午报",
     "date": "2027-01-01",
-    "at": "2026-12-31T17:59:41.719Z",
+    "at": "2027-01-01T03:52:57.345Z",
     "platforms": [
       {
         "key": "weibo",
@@ -20,26 +20,26 @@
           },
           {
             "rank": 2,
-            "title": "新年快乐",
-            "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&t=31&band_rank=2&Refer=top",
+            "title": "跨年演唱会各卫视收视率",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "2027新年贺词金句",
-            "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%23&t=31&band_rank=3&Refer=top",
+            "title": "新年贺词温暖人心凝聚奋进力量",
+            "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E5%87%9D%E8%81%9A%E5%A5%8B%E8%BF%9B%E5%8A%9B%E9%87%8F%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "2027壁纸",
-            "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8&t=31&band_rank=4&Refer=top",
+            "title": "车厘子自由了但不好吃了",
+            "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "湖南卫视30年母带",
-            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6&t=31&band_rank=5&Refer=top",
+            "title": "特斯拉第三代人形机器人亮相",
+            "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -56,26 +56,26 @@
           },
           {
             "rank": 2,
-            "title": "习近平：努力建设世界一流军队",
-            "url": "https://www.douyin.com/hot/2849786",
+            "title": "2026硬核成绩单",
+            "url": "https://www.douyin.com/hot/2850432",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "带着热爱和期许一起奔赴2027",
-            "url": "https://www.douyin.com/hot/2849937",
+            "title": "幸福需要大家一起创造和守护",
+            "url": "https://www.douyin.com/hot/2849694",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "想看看你的跨年IP",
-            "url": "https://www.douyin.com/hot/2848747",
+            "title": "2027年的第一条祝福",
+            "url": "https://www.douyin.com/hot/2850209",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "好好生活的你就很了不起",
-            "url": "https://www.douyin.com/hot/2848543",
+            "title": "长春大冬会火炬传递仪式",
+            "url": "https://www.douyin.com/hot/2850773",
             "hot": ""
           }
         ]
@@ -98,20 +98,20 @@
           },
           {
             "rank": 3,
-            "title": "黄霄雲开嗓把我送回索拉里斯",
-            "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E9%9C%84%E9%9B%B2%E5%BC%80%E5%97%93%E6%8A%8A%E6%88%91%E9%80%81%E5%9B%9E%E7%B4%A2%E6%8B%89%E9%87%8C%E6%96%AF",
+            "title": "天安门广场升旗仪式",
+            "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "外交部发言人祝大家新年快乐",
-            "url": "https://search.bilibili.com/all?keyword=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA%E7%A5%9D%E5%A4%A7%E5%AE%B6%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90",
+            "title": "OpenAI称突破理论物理",
+            "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E7%AA%81%E7%A0%B4%E7%90%86%E8%AE%BA%E7%89%A9%E7%90%86",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "央视2026新闻年鉴",
-            "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%862026%E6%96%B0%E9%97%BB%E5%B9%B4%E9%89%B4",
+            "title": "国防部的新年祝福有多硬核",
+            "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E9%98%B2%E9%83%A8%E7%9A%84%E6%96%B0%E5%B9%B4%E7%A5%9D%E7%A6%8F%E6%9C%89%E5%A4%9A%E7%A1%AC%E6%A0%B8",
             "hot": ""
           }
         ]
