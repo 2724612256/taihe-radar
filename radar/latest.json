@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T18:23:33.936Z",
+  "generatedAt": "2027-01-02T03:33:50.199Z",
   "edition": {
-    "id": "ed_2027-01-02_morning",
-    "slot": "morning",
-    "slotName": "早报",
+    "id": "ed_2027-01-02_noon",
+    "slot": "noon",
+    "slotName": "午报",
     "date": "2027-01-02",
-    "at": "2027-01-01T18:23:33.936Z",
+    "at": "2027-01-02T03:33:50.199Z",
     "platforms": [
       {
         "key": "weibo",
@@ -14,32 +14,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "3.5亿台iPhone或面临威胁",
-            "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=1&Refer=top",
+            "title": "一夜之间伊朗发生了什么",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%23&t=31&band_rank=1&Refer=top",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "129万抗癌针纳入医保后患者自付10万",
-            "url": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23&t=31&band_rank=2&Refer=top",
+            "title": "美军打击伊朗镐山",
+            "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%86%9B%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%E9%95%90%E5%B1%B1&t=31&band_rank=2&Refer=top",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "足迹2026",
-            "url": "https://s.weibo.com/weibo?q=%23%E8%B6%B3%E8%BF%B92026%23&t=31&band_rank=3&Refer=top",
+            "title": "一起拼出新年贺词里的奋进中国",
+            "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E6%8B%BC%E5%87%BA%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E5%A5%8B%E8%BF%9B%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=3&Refer=top",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "贾玲隔两三天才回刘德华微信",
-            "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23&t=31&band_rank=4&Refer=top",
+            "title": "穆杰塔巴",
+            "url": "https://s.weibo.com/weibo?q=%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4&t=31&band_rank=4&Refer=top",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "周深演唱会获得吉尼斯世界纪录",
-            "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8E%B7%E5%BE%97%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23&t=31&band_rank=5&Refer=top",
+            "title": "沈腾贾玲疯了",
+            "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E7%96%AF%E4%BA%86%23&t=31&band_rank=5&Refer=top",
             "hot": ""
           }
         ]
@@ -50,32 +50,32 @@
         "items": [
           {
             "rank": 1,
+            "title": "以色列认为穆杰塔巴已身亡",
+            "url": "https://www.douyin.com/hot/2853514",
+            "hot": ""
+          },
+          {
+            "rank": 2,
+            "title": "伊朗最高领袖的地堡遭袭",
+            "url": "https://www.douyin.com/hot/2853276",
+            "hot": ""
+          },
+          {
+            "rank": 3,
+            "title": "冬日冷资源成为拉动经济的热产业",
+            "url": "https://www.douyin.com/hot/2853428",
+            "hot": ""
+          },
+          {
+            "rank": 4,
             "title": "军人家属证正式启用",
             "url": "https://www.douyin.com/hot/2851272",
             "hot": ""
           },
           {
-            "rank": 2,
-            "title": "羊年当然要做小羊美甲",
-            "url": "https://www.douyin.com/hot/2851866",
-            "hot": ""
-          },
-          {
-            "rank": 3,
-            "title": "足迹2026",
-            "url": "https://www.douyin.com/hot/2852609",
-            "hot": ""
-          },
-          {
-            "rank": 4,
-            "title": "北京首钢95:78上海久事",
-            "url": "https://www.douyin.com/hot/2852781",
-            "hot": ""
-          },
-          {
             "rank": 5,
-            "title": "2027年的第一条祝福",
-            "url": "https://www.douyin.com/hot/2850209",
+            "title": "以色列全境拉响警报",
+            "url": "https://www.douyin.com/hot/2853047",
             "hot": ""
           }
         ]
@@ -86,32 +86,32 @@
         "items": [
           {
             "rank": 1,
-            "title": "2027新年贺词",
-            "url": "https://search.bilibili.com/all?keyword=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+            "title": "韩立突破血罗罩",
+            "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B%E7%AA%81%E7%A0%B4%E8%A1%80%E7%BD%97%E7%BD%A9",
             "hot": ""
           },
           {
             "rank": 2,
-            "title": "B站跨年晚会全程回顾",
-            "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+            "title": "德爷空降黑龙江荒野求生",
+            "url": "https://search.bilibili.com/all?keyword=%E5%BE%B7%E7%88%B7%E7%A9%BA%E9%99%8D%E9%BB%91%E9%BE%99%E6%B1%9F%E8%8D%92%E9%87%8E%E6%B1%82%E7%94%9F",
             "hot": ""
           },
           {
             "rank": 3,
-            "title": "在高中元旦联欢会上跳宅舞",
-            "url": "https://search.bilibili.com/all?keyword=%E5%9C%A8%E9%AB%98%E4%B8%AD%E5%85%83%E6%97%A6%E8%81%94%E6%AC%A2%E4%BC%9A%E4%B8%8A%E8%B7%B3%E5%AE%85%E8%88%9E",
+            "title": "UP主打破PUBG最远击杀纪录",
+            "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%89%93%E7%A0%B4PUBG%E6%9C%80%E8%BF%9C%E5%87%BB%E6%9D%80%E7%BA%AA%E5%BD%95",
             "hot": ""
           },
           {
             "rank": 4,
-            "title": "DDR5颗粒合约价下跌",
-            "url": "https://search.bilibili.com/all?keyword=DDR5%E9%A2%97%E7%B2%92%E5%90%88%E7%BA%A6%E4%BB%B7%E4%B8%8B%E8%B7%8C",
+            "title": "植物娘大战僵尸新版预告",
+            "url": "https://search.bilibili.com/all?keyword=%E6%A4%8D%E7%89%A9%E5%A8%98%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B8%E6%96%B0%E7%89%88%E9%A2%84%E5%91%8A",
             "hot": ""
           },
           {
             "rank": 5,
-            "title": "KSG战胜深圳DYG KPL",
-            "url": "https://search.bilibili.com/all?keyword=KSG%20%E6%B7%B1%E5%9C%B3DYG",
+            "title": "Gemini开年额度全部重置",
+            "url": "https://search.bilibili.com/all?keyword=Gemini%E5%BC%80%E5%B9%B4%E9%A2%9D%E5%BA%A6%E5%85%A8%E9%83%A8%E9%87%8D%E7%BD%AE",
             "hot": ""
           }
         ]
